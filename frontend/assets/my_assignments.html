@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tickets and tasks assigned to the selected employee">
-  <title>My Assignments | OmniCommand</title>
+  <title>My Assignments | Omni-brain</title>
   <link rel="icon" type="image/png" href="assets/omnitechpro-fireball-transparent.png">
   <style>
     :root { color-scheme: light; --bg: #f6f6f6; --panel: #fff; --line: #dedede; --text: #333; --muted: #666; --accent: #ffa500; --section-green: #217a47; }
@@ -86,11 +86,14 @@
   </style>
   <link rel="stylesheet" href="theme.css?v=11">
   <script src="theme.js?v=4"></script>
+  <script src="whats_new.js?v=1"></script>
+  <script src="version_badge.js?v=1"></script>
+  <script src="sample_data.js?v=2"></script>
 </head>
 <body>
   <header>
     <div class="bar shell">
-      <a class="brand" href="index.html" aria-label="OmniCommand home"><span class="mark" aria-hidden="true"><img src="assets/omnitechpro-fireball-transparent.png" width="128" height="163" alt=""></span><span>OmniCommand</span></a>
+      <a class="brand" href="index.html" aria-label="Omni-brain home"><span class="mark" aria-hidden="true"><img src="assets/omnitechpro-fireball-transparent.png" width="128" height="163" alt=""></span><span>Omni-brain</span></a>
       <div class="current-employee"><select id="current-employee" aria-label="Current employee"><option value="">Loading employees...</option></select></div>
       <script src="assets/current_user.js?v=4"></script>
       <div class="theme-menu">
@@ -118,7 +121,7 @@
     </div></nav>
   </header>
   <main class="shell">
-    <div class="page-heading"><div><p class="eyebrow">OmniCommand</p><h1>My Assignments</h1></div><p class="result-count" id="employee-name"></p></div>
+    <div class="page-heading"><div><p class="eyebrow">Omni-brain</p><h1>My Assignments</h1></div><p class="result-count" id="employee-name"></p></div>
     <p id="selection-prompt" class="selection-prompt" role="status">Choose a current employee above to see assignments.</p>
     <div id="assignment-content" hidden>
       <section class="assignment-section" aria-labelledby="tickets-heading">
