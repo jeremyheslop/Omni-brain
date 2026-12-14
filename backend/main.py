@@ -19,7 +19,9 @@ app = FastAPI()
 app.mount("/ai", rag_app)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://127.0.0.1:3000", "http://localhost:3000"],
+    allow_origins=[
+        f"http://{host}:{os.getenv('FRONTEND_PORT', '3000')}" for host in ("127.0.0.1", "localhost")
+    ],
     allow_methods=["GET", "POST", "PUT"],
     allow_headers=["Content-Type"],
 )
