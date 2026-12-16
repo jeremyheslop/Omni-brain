@@ -20,7 +20,9 @@ app.mount("/ai", rag_app)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        f"http://{host}:{os.getenv('FRONTEND_PORT', '3000')}" for host in ("127.0.0.1", "localhost")
+        f"http://{host}:{port}"
+        for host in ("127.0.0.1", "localhost")
+        for port in {os.getenv("FRONTEND_PORT", "3000"), "3000", "3100"}
     ],
     allow_methods=["GET", "POST", "PUT"],
     allow_headers=["Content-Type"],
